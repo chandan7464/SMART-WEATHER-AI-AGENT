@@ -1,0 +1,35 @@
+{
+  "name": "smart-weather-ai-agent",
+  "version": "1.0.0",
+  "description": "An AI-powered weather assistant built with Node.js, Google Gemini Function Calling, and OpenWeather API.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "gemini",
+    "google-ai",
+    "genai",
+    "weather",
+    "weather-api",
+    "openweather",
+    "function-calling",
+    "ai-agent",
+    "nodejs",
+    "javascript",
+    "chatbot",
+    "llm"
+  ],
+  "author": "Chandan Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.38.0",
+    "dotenv": "^17.2.3",
+    "readline-sync": "^1.4.10"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
